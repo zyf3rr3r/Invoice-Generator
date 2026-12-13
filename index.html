@@ -898,7 +898,7 @@
         <div class="form-row">
           <div class="form-group">
             <label>Invoice Number</label>
-            <input type="text" id="inp-inv-num" value="INV-2026-001" oninput="updatePreview()">
+            <input type="text" id="inp-inv-num" value="INV-SAMPLE-001" oninput="updatePreview()">
           </div>
           <div class="form-group">
             <label>Currency</label>
@@ -928,25 +928,25 @@
       <div class="editor-card">
         <div class="form-group">
           <label>Full Legal Name</label>
-          <input type="text" id="inp-name" value="Alex Morgan" oninput="updatePreview()">
+          <input type="text" id="inp-name" value="Sample Freelancer" oninput="updatePreview()">
         </div>
         <div class="form-group">
           <label>Professional Title</label>
-          <input type="text" id="inp-role" value="Independent Web Developer" oninput="updatePreview()">
+          <input type="text" id="inp-role" value="Independent Software Consultant" oninput="updatePreview()">
         </div>
         <div class="form-row">
           <div class="form-group">
             <label>Email Address</label>
-            <input type="email" id="inp-email" value="alex.morgan@example.com" oninput="updatePreview()">
+            <input type="email" id="inp-email" value="freelancer@example.com" oninput="updatePreview()">
           </div>
           <div class="form-group">
             <label>Mobile Number</label>
-            <input type="text" id="inp-mobile" value="+1 (555) 014-8920" oninput="updatePreview()">
+            <input type="text" id="inp-mobile" value="+00 (000) 000-0000" oninput="updatePreview()">
           </div>
         </div>
         <div class="form-group">
           <label>City & Address</label>
-          <input type="text" id="inp-address" value="123 Studio Lane, San Francisco, CA 94107" oninput="updatePreview()">
+          <input type="text" id="inp-address" value="123 Sample Street, Example City, Country" oninput="updatePreview()">
         </div>
       </div>
 
@@ -955,17 +955,17 @@
       <div class="editor-card">
         <div class="form-group">
           <label>Client / Entity Name</label>
-          <input type="text" id="inp-client-name" value="Acme Studio LLC" oninput="updatePreview()">
+          <input type="text" id="inp-client-name" value="Example Client Co. (Fictional Sample)" oninput="updatePreview()">
         </div>
         <div class="form-group">
           <label>Client Address</label>
-          <textarea id="inp-client-addr" oninput="updatePreview()">450 Market Street, Suite 800
-San Francisco, CA 94105
-United States</textarea>
+          <textarea id="inp-client-addr" oninput="updatePreview()">456 Placeholder Avenue, Suite 100
+Example City, State 00000
+Example Country</textarea>
         </div>
         <div class="form-group">
           <label>Attention / Department</label>
-          <input type="text" id="inp-client-attn" value="Accounts Payable / Operations" oninput="updatePreview()">
+          <input type="text" id="inp-client-attn" value="Accounts Payable (Sample)" oninput="updatePreview()">
         </div>
       </div>
 
@@ -974,16 +974,16 @@ United States</textarea>
       <div class="editor-card">
         <div class="form-group">
           <label>Project / Engagement Title</label>
-          <input type="text" id="inp-ref-title" value="Web Application Redesign" oninput="updatePreview()">
+          <input type="text" id="inp-ref-title" value="Sample Web Project" oninput="updatePreview()">
         </div>
         <div class="form-row">
           <div class="form-group">
             <label>Subject</label>
-            <input type="text" id="inp-ref-subject" value="Client Portal Frontend Refresh" oninput="updatePreview()">
+            <input type="text" id="inp-ref-subject" value="Example Portal Frontend Build" oninput="updatePreview()">
           </div>
           <div class="form-group">
             <label>Status</label>
-            <input type="text" id="inp-ref-status" value="Completed & Delivered" oninput="updatePreview()">
+            <input type="text" id="inp-ref-status" value="Fictional Sample Data (Not Real)" oninput="updatePreview()">
           </div>
         </div>
       </div>
@@ -1005,11 +1005,11 @@ United States</textarea>
         <div class="form-row">
           <div class="form-group">
             <label>Account Name</label>
-            <input type="text" id="inp-pay-acct-name" value="Alex Morgan" oninput="updatePreview()">
+            <input type="text" id="inp-pay-acct-name" value="Sample Freelancer" oninput="updatePreview()">
           </div>
           <div class="form-group">
             <label>Account / Wallet Number</label>
-            <input type="text" id="inp-pay-number" value="0000 0148 9200" oninput="updatePreview()">
+            <input type="text" id="inp-pay-number" value="0000 0000 0000" oninput="updatePreview()">
           </div>
         </div>
         <div class="form-group">
@@ -1033,18 +1033,18 @@ United States</textarea>
           <!-- HEADER -->
           <div class="inv-header">
             <div class="inv-consultant">
-              <h1 id="pv-name">Alex Morgan</h1>
-              <div class="inv-role" id="pv-role">Independent Web Developer</div>
+              <h1 id="pv-name">Sample Freelancer</h1>
+              <div class="inv-role" id="pv-role">Independent Software Consultant</div>
               <div class="inv-contact">
-                <span id="pv-address">123 Studio Lane, San Francisco, CA 94107</span><br>
-                Email: <a id="pv-email-link" href="mailto:alex.morgan@example.com"><strong id="pv-email">alex.morgan@example.com</strong></a><br>
-                Mobile: <span id="pv-mobile">+1 (555) 014-8920</span>
+                <span id="pv-address">123 Sample Street, Example City, Country</span><br>
+                Email: <a id="pv-email-link" href="mailto:freelancer@example.com"><strong id="pv-email">freelancer@example.com</strong></a><br>
+                Mobile: <span id="pv-mobile">+00 (000) 000-0000</span>
               </div>
             </div>
             <div class="inv-title-box">
               <h2>INVOICE</h2>
               <table class="inv-meta-table">
-                <tr><td class="lbl">Invoice No:</td><td class="val" id="pv-inv-num">INV-2026-001</td></tr>
+                <tr><td class="lbl">Invoice No:</td><td class="val" id="pv-inv-num">INV-SAMPLE-001</td></tr>
                 <tr><td class="lbl">Date:</td><td class="val" id="pv-inv-date">January 15, 2026</td></tr>
                 <tr><td class="lbl">Due Date:</td><td class="val" id="pv-inv-terms">Net 15 Days</td></tr>
                 <tr><td class="lbl">Currency:</td><td class="val" id="pv-currency-label">USD ($)</td></tr>
@@ -1056,22 +1056,22 @@ United States</textarea>
           <div class="inv-billing-row">
             <div class="inv-card">
               <div class="inv-card-lbl">Billed To</div>
-              <div class="inv-card-name" id="pv-client-name">Acme Studio LLC</div>
+              <div class="inv-card-name" id="pv-client-name">Example Client Co. (Fictional Sample)</div>
               <div class="inv-card-body" id="pv-client-addr">
-                450 Market Street, Suite 800<br>
-                San Francisco, CA 94105<br>
-                United States
+                456 Placeholder Avenue, Suite 100<br>
+                Example City, State 00000<br>
+                Example Country
               </div>
               <div class="inv-card-body" style="margin-top: 3px;">
-                <strong>Attn:</strong> <span id="pv-client-attn">Accounts Payable / Operations</span>
+                <strong>Attn:</strong> <span id="pv-client-attn">Accounts Payable (Sample)</span>
               </div>
             </div>
             <div class="inv-card">
               <div class="inv-card-lbl">Engagement Reference</div>
-              <div class="inv-card-name" id="pv-ref-title">Web Application Redesign</div>
+              <div class="inv-card-name" id="pv-ref-title">Sample Web Project</div>
               <div class="inv-card-body">
-                <strong>Subject:</strong> <span id="pv-ref-subject">Client Portal Frontend Refresh</span><br>
-                <strong>Status:</strong> <span id="pv-ref-status">Completed & Delivered</span>
+                <strong>Subject:</strong> <span id="pv-ref-subject">Example Portal Frontend Build</span><br>
+                <strong>Status:</strong> <span id="pv-ref-status">Fictional Sample Data (Not Real)</span>
               </div>
             </div>
           </div>
@@ -1083,8 +1083,8 @@ United States</textarea>
                 <tr>
                   <th style="width: 55%;">Description of Services</th>
                   <th class="c" style="width: 15%;">Qty</th>
-                  <th class="r" style="width: 15%;" id="th-rate-col">Rate (PHP)</th>
-                  <th class="r" style="width: 15%;" id="th-amount-col">Amount (PHP)</th>
+                  <th class="r" style="width: 15%;" id="th-rate-col">Rate (USD)</th>
+                  <th class="r" style="width: 15%;" id="th-amount-col">Amount (USD)</th>
                 </tr>
               </thead>
               <tbody id="pv-items-body"></tbody>
@@ -1096,7 +1096,7 @@ United States</textarea>
             <table class="inv-totals-tbl">
               <tr>
                 <td class="lbl">Subtotal:</td>
-                <td class="val" id="pv-subtotal">₱2,000.00</td>
+                <td class="val" id="pv-subtotal">$1,800.00</td>
               </tr>
               <tr>
                 <td class="lbl">Tax / VAT (0%):</td>
@@ -1104,7 +1104,7 @@ United States</textarea>
               </tr>
               <tr class="grand">
                 <td class="lbl">Total Amount Due:</td>
-                <td class="val" id="pv-grand-total">₱2,000.00 PHP</td>
+                <td class="val" id="pv-grand-total">$1,800.00 USD</td>
               </tr>
             </table>
           </div>
@@ -1117,27 +1117,28 @@ United States</textarea>
                 <div class="gl">Payment Method:</div>
                 <div class="gv" id="pv-pay-method">Bank / Digital Wallet Transfer</div>
                 <div class="gl">Account Name:</div>
-                <div class="gv" id="pv-pay-acct-name">Alex Morgan</div>
+                <div class="gv" id="pv-pay-acct-name">Sample Freelancer</div>
                 <div class="gl">Account / Wallet:</div>
-                <div class="gv hl" id="pv-pay-number">0000 0148 9200</div>
+                <div class="gv hl" id="pv-pay-number">0000 0000 0000</div>
                 <div class="gl">Contact Email:</div>
-                <div class="gv" id="pv-pay-email">alex.morgan@example.com</div>
+                <div class="gv" id="pv-pay-email">freelancer@example.com</div>
                 <div class="gl">Payment Reference:</div>
-                <div class="gv" id="pv-pay-ref">INV-2026-001</div>
+                <div class="gv" id="pv-pay-ref">INV-SAMPLE-001</div>
                 <div class="gl">Transfer Type:</div>
                 <div class="gv">Wire / ACH / Instant Transfer</div>
               </div>
             </div>
             <div class="inv-qr-box" id="pv-qr-box">
               <img id="pv-qr-img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCI+CiAgPHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxMjAiIGZpbGw9IiNmZmZmZmYiLz4KICA8cmVjdCB4PSIxMCIgeT0iMTAiIHdpZHRoPSIzMCIgaGVpZ2h0PSIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGYxNzJhIiBzdHJva2Utd2lkdGg9IjYiLz4KICA8cmVjdCB4PSIxOSIgeT0iMTkiIHdpZHRoPSIxMiIgaGVpZ2h0PSIxMiIgZmlsbD0iIzBmMTcyYSIvPgogIDxyZWN0IHg9IjgwIiB5PSIxMCIgd2lkdGg9IjMwIiBoZWlnaHQ9IjMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMwZjE3MmEiIHN0cm9rZS13aWR0aD0iNiIvPgogIDxyZWN0IHg9Ijg5IiB5PSIxOSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEyIiBmaWxsPSIjMGYxNzJhIi8+CiAgPHJlY3QgeD0iMTAiIHk9IjgwIiB3aWR0aD0iMzAiIGhlaWdodD0iMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBmMTcyYSIgc3Ryb2tlLXdpZHRoPSI2Ii8+CiAgPHJlY3QgeD0iMTkiIHk9Ijg5IiB3aWR0aD0iMTIiIGhlaWdodD0iMTIiIGZpbGw9IiMwZjE3MmEiLz4KICA8cmVjdCB4PSI1MCIgeT0iMTIiIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIGZpbGw9IiMwZjE3MmEiLz4KICA8cmVjdCB4PSI2NCIgeT0iMTIiIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIGZpbGw9IiMwZjE3MmEiLz4KICA8cmVjdCB4PSI1MCIgeT0iMjgiIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIGZpbGw9IiMwZjE3MmEiLz4KICA8cmVjdCB4PSIxMiIgeT0iNTIiIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIGZpbGw9IiMwZjE3MmEiLz4KICA8cmVjdCB4PSIyOCIgeT0iNTIiIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIGZpbGw9IiMwZjE3MmEiLz4KICA8cmVjdCB4PSI0OCIgeT0iNDgiIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgcng9IjQiIGZpbGw9IiMyNTYzZWIiLz4KICA8dGV4dCB4PSI2MCIgeT0iNjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmZmZmIj5RUjwvdGV4dD4KICA8cmVjdCB4PSI4NCIgeT0iNTIiIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIGZpbGw9IiMwZjE3MmEiLz4KICA8cmVjdCB4PSIxMDAiIHk9IjUyIiB3aWR0aD0iOCIgaGVpZ2h0PSI4IiBmaWxsPSIjMGYxNzJhIi8+CiAgPHJlY3QgeD0iNTIiIHk9Ijg0IiB3aWR0aD0iOCIgaGVpZ2h0PSI4IiBmaWxsPSIjMGYxNzJhIi8+CiAgPHJlY3QgeD0iNjgiIHk9Ijg0IiB3aWR0aD0iOCIgaGVpZ2h0PSI4IiBmaWxsPSIjMGYxNzJhIi8+CiAgPHJlY3QgeD0iODQiIHk9Ijg0IiB3aWR0aD0iMTIiIGhlaWdodD0iMTIiIGZpbGw9IiMwZjE3MmEiLz4KICA8cmVjdCB4PSI1MiIgeT0iMTAwIiB3aWR0aD0iMTYiIGhlaWdodD0iOCIgZmlsbD0iIzBmMTcyYSIvPgogIDxyZWN0IHg9Ijk4IiB5PSI5OCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjEwIiBmaWxsPSIjMGYxNzJhIi8+Cjwvc3ZnPg==" alt="Payment QR Code">
-              <div class="inv-qr-cap">SAMPLE PAYMENT QR</div>
-              <div class="inv-qr-sub">Upload your own QR code in sidebar</div>
+              <div class="inv-qr-cap">SAMPLE QR (NOT REAL)</div>
+              <div class="inv-qr-sub">Fictional placeholder - upload yours</div>
             </div>
           </div>
 
           <!-- FOOTER -->
           <div class="inv-footer">
-            Thank you for your business. For any billing inquiries, please contact <span id="pv-foot-name">Alex Morgan</span> at <strong id="pv-foot-email">alex.morgan@example.com</strong> or <span id="pv-foot-mobile">+1 (555) 014-8920</span>.
+            Thank you for your business. For any billing inquiries, please contact <span id="pv-foot-name">Sample Freelancer</span> at <strong id="pv-foot-email">freelancer@example.com</strong> or <span id="pv-foot-mobile">+00 (000) 000-0000</span>.<br>
+            <span style="color:#64748b; font-size:9px;">Sample preview only: all names, companies, addresses, numbers, and QR code shown are fictional placeholders, not real data.</span>
           </div>
 
         </div>
@@ -1160,8 +1161,8 @@ United States</textarea>
 
     let lineItems = [
       {
-        title: "Web Application UI Redesign & Frontend Implementation",
-        desc: "• Responsive dashboard architecture and reusable component library\n• Interactive client portal views with live search and filtering\n• Cross-browser QA, accessibility audit, and performance optimization\n• Production build setup and handoff documentation",
+        title: "Sample Web Application Development (Fictional Item)",
+        desc: "• Example deliverable 1: UI layout and reusable component library\n• Example deliverable 2: Interactive views with search and filtering\n• Example deliverable 3: QA testing and handoff documentation\n• Note: All names, addresses, amounts, and QR shown here are fictional sample values",
         qty: "1 Project",
         rate: 1800
       }
@@ -1422,36 +1423,39 @@ United States</textarea>
       }
 
       if (type === "web") {
-        document.getElementById("inp-inv-num").value = "INV-2026-001";
+        document.getElementById("inp-inv-num").value = "INV-SAMPLE-001";
         document.getElementById("inp-currency").value = "USD";
-        document.getElementById("inp-ref-title").value = "Web Application Redesign";
-        document.getElementById("inp-ref-subject").value = "Client Portal Frontend Refresh";
+        document.getElementById("inp-ref-title").value = "Sample Web Project";
+        document.getElementById("inp-ref-subject").value = "Example Portal Frontend Build";
+        document.getElementById("inp-ref-status").value = "Fictional Sample Data (Not Real)";
         lineItems = [{
-          title: "Web Application UI Redesign & Frontend Implementation",
-          desc: "• Responsive dashboard architecture and reusable component library\n• Interactive client portal views with live search and filtering\n• Cross-browser QA, accessibility audit, and performance optimization\n• Production build setup and handoff documentation",
+          title: "Sample Web Application Development (Fictional Item)",
+          desc: "• Example deliverable 1: UI layout and reusable component library\n• Example deliverable 2: Interactive views with search and filtering\n• Example deliverable 3: QA testing and handoff documentation\n• Note: All names, addresses, amounts, and QR shown here are fictional sample values",
           qty: "1 Project",
           rate: 1800
         }];
       } else if (type === "retainer") {
-        document.getElementById("inp-inv-num").value = "INV-2026-002";
+        document.getElementById("inp-inv-num").value = "INV-SAMPLE-002";
         document.getElementById("inp-currency").value = "USD";
-        document.getElementById("inp-ref-title").value = "Monthly Technical Retainer";
-        document.getElementById("inp-ref-subject").value = "Frontend Maintenance & Support";
+        document.getElementById("inp-ref-title").value = "Sample Monthly Retainer";
+        document.getElementById("inp-ref-subject").value = "Example Maintenance & Support";
+        document.getElementById("inp-ref-status").value = "Fictional Sample Data (Not Real)";
         lineItems = [
           {
-            title: "Monthly Frontend Maintenance & Performance Support",
-            desc: "• Ongoing UI enhancements and responsive bug fixes\n• Dependency updates, security reviews, and Lighthouse monitoring\n• Deployment support and technical documentation",
+            title: "Sample Monthly Maintenance & Support (Fictional Item)",
+            desc: "• Example task 1: Ongoing UI updates and bug fixes\n• Example task 2: Dependency updates and routine checks\n• Example task 3: Deployment support and documentation",
             qty: "1 Month",
             rate: 1200
           }
         ];
       } else if (type === "blank") {
-        document.getElementById("inp-inv-num").value = "INV-2026-003";
-        document.getElementById("inp-ref-title").value = "Technical Consulting";
+        document.getElementById("inp-inv-num").value = "INV-SAMPLE-003";
+        document.getElementById("inp-ref-title").value = "Sample Consulting Project";
         document.getElementById("inp-ref-subject").value = "General Advisory & Support";
+        document.getElementById("inp-ref-status").value = "Fictional Sample Data (Not Real)";
         lineItems = [{
-          title: "Technical Consulting & Advisory",
-          desc: "• Scope of deliverables and technical execution",
+          title: "Sample Consulting Service (Fictional Item)",
+          desc: "• Replace with your own scope of deliverables",
           qty: "1 Engagement",
           rate: 500
         }];
