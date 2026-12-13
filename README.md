@@ -4,6 +4,8 @@ A responsive, single-page freelance invoice generator web application featuring 
 
 Designed for freelancers, independent consultants, and service providers who need clean, professional, single-page invoices without awkward page-break overflow.
 
+> **AI Agent Skill:** Also available as a free `SKILL.md` package for Claude Code, Cursor, Codex CLI, and Gemini CLI on [Agensi](https://www.agensi.io/creators/frenzel-ferrer).
+
 ---
 
 ## Visual Preview
@@ -50,6 +52,12 @@ To use the generator anywhere on your phone or laptop as a live web application:
    ```
    https://zyf3rr3r.github.io/Invoice-Generator/
    ```
+
+---
+
+### Option 3: Use Directly From Your AI Agent (Agensi)
+Prefer generating invoices straight from Claude Code, Cursor, Codex CLI, or Gemini CLI?
+- Install the free **Freelance Invoice Generator** skill from [agensi.io/creators/frenzel-ferrer](https://www.agensi.io/creators/frenzel-ferrer).
 
 ---
 
